@@ -9,6 +9,8 @@
 
 Shocked Future Studios is a creative game studio focused on building compelling narratives, unique gameplay mechanics, and mod-driven innovation. Whether we're developing original titles or reimagining existing ones, our goal is to push the boundaries of interactive storytelling.
 
+We are LGBTQ+ owned and Latino owned. Any discrimination in our spaces will **NOT** be tolorated.
+
 ---
 
 ## 📬 Connect With Us
